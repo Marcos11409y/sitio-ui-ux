@@ -9,5 +9,5 @@ Primera versión de un sitio web responsivo desarrollado con **HTML5**, **CSS3**
 - **Retroalimentación al usuario:** menú desplegable en pantallas pequeñas y mensaje de confirmación al enviar el formulario.
 
 ## Enlaces
-- **Repositorio:** `https://github.com/TU-USUARIO/sitio-ui-ux`
-- **Sitio publicado (GitHub Pages):** `https://TU-USUARIO.github.io/sitio-ui-ux/`
+- **Repositorio:** `https://github.com/Marcos11409y/sitio-ui-ux`
+- **Sitio publicado (GitHub Pages):** `https://Marcos11409y.github.io/sitio-ui-ux/`
