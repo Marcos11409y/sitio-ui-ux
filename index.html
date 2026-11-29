@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estudio UI/UX — Sitio Responsivo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav-flex">
+      <a href="#inicio" class="logo">UI/UX Lab</a>
+      <button id="menuBtn" class="menu-btn" aria-label="Abrir menú">☰</button>
+      <nav id="navMenu" class="nav-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#principios">Principios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container">
+        <h1>Diseño Web Responsivo con Enfoque UI/UX</h1>
+        <p>
+          Interfaz clara, legible y adaptable a celular, tablet y escritorio, pensada para
+          una navegación simple y directa.
+        </p>
+        <a href="#principios" class="btn-primary">Ver principios</a>
+      </div>
+    </section>
+
+    <section id="principios" class="section">
+      <div class="container">
+        <h2>Principios aplicados</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Claridad visual</h3>
+            <p>Jerarquía de títulos, buen contraste y bloques cortos para leer sin cansancio.</p>
+          </article>
+          <article class="card">
+            <h3>Diseño adaptable</h3>
+            <p>Distribución flexible que se reacomoda según el ancho de pantalla sin romperse.</p>
+          </article>
+          <article class="card">
+            <h3>Respuesta inmediata</h3>
+            <p>Acciones visibles, estados claros al interactuar y retroalimentación al usuario.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section alt-bg">
+      <div class="container form-box">
+        <h2>Prueba de interacción</h2>
+        <form id="demoForm">
+          <label for="nombre">Tu nombre</label>
+          <input id="nombre" type="text" placeholder="Ej. David" required />
+
+          <label for="mensaje">Comentario rápido</label>
+          <textarea id="mensaje" rows="3" placeholder="Escribe algo..." required></textarea>
+
+          <button type="submit" class="btn-primary">Enviar</button>
+        </form>
+        <p id="formFeedback" class="feedback" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Proyecto 1ra revisión — HTML5, CSS3 y JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
